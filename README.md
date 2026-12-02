@@ -76,7 +76,8 @@ jsonui-test-runner/
 │   ├── flow-test.schema.json
 │   ├── actions.schema.json
 │   ├── results.schema.json
-│   └── progress.schema.json
+│   ├── progress.schema.json
+│   └── verify-record.schema.json  # jsonui-test verify の記録（書くのはツールチェーンだけ）
 ├── drivers/                    # プラットフォーム別ドライバー
 │   ├── ios/                    # XCUITest実装
 │   ├── android/                # UIAutomator実装
